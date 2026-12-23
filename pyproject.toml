@@ -43,7 +43,7 @@ dev=[
 [project.scripts]
 ovt = "ovt.__main__:run"
 
-[tool.setuptools.packages]
+[tool.setuptools]
 package-dir = { "" = "src" }
 packages = { find = { where = ["src"] } }
 
