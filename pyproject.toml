@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "catcho"
+version = "0.0.1dev1"
+description = "Coming Soon. By now"
+readme = { file = "README.md", content-type = "text/markdown", charset = "utf-8" }
+license = "MIT"
+authors = [
+    { name = "tutosrive", email = "tutosriveorg@gmail.com" }
+]
+requires-python = ">=3.8"
+
+dependencies = [
+    "textual==8.2.8"
+]
+
+classifiers=[
+    "Intended Audience :: Developers",
+    "Topic :: Utilities",
+    "Programming Language :: Python",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+]
+
+[tool.setuptools.packages]
+find = { include = ["venv"] }
+
+[project.urls]
+"Repository" = "https://github.com/tutosrive/venv/"
+"YouTube" = "https://www.youtube.com/@tutosrive"
