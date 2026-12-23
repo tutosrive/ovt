@@ -1,3 +1,0 @@
-textual==8.2.8
-textual-dev==1.8.0
-build==1.6.1
