@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovt"
-version = "0.0.1dev1"
+version = "0.0.1dev2"
 description = "Coming Soon. By now"
 readme = { file = "README.md", content-type = "text/markdown", charset = "utf-8" }
 license = "MIT"
@@ -40,8 +40,12 @@ dev=[
     "chromolog==0.2.5"
 ]
 
+[project.scripts]
+ovt = "ovt.__main__:run"
+
 [tool.setuptools.packages]
 find = { include = ["ovt"] }
+
 
 [project.urls]
 "Repository" = "https://github.com/tutosrive/ovt/"
