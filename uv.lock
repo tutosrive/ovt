@@ -1640,9 +1640,10 @@ wheels = [
 
 [[package]]
 name = "ovt"
-version = "0.0.1.dev1"
+version = "0.0.2b1"
 source = { editable = "." }
 dependencies = [
+    { name = "chromolog" },
     { name = "textual" },
 ]
 
@@ -1650,18 +1651,19 @@ dependencies = [
 dev = [
     { name = "build", version = "1.4.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.10'" },
     { name = "build", version = "1.6.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.10'" },
-    { name = "chromolog" },
     { name = "textual" },
     { name = "textual-dev" },
 ]
 
 [package.metadata]
-requires-dist = [{ name = "textual", specifier = "==8.2.8" }]
+requires-dist = [
+    { name = "chromolog", specifier = "==0.2.5" },
+    { name = "textual", specifier = "==8.2.8" },
+]
 
 [package.metadata.requires-dev]
 dev = [
     { name = "build" },
-    { name = "chromolog", specifier = "==0.2.5" },
     { name = "textual", specifier = "==8.2.8" },
     { name = "textual-dev", specifier = "==1.8.0" },
 ]
