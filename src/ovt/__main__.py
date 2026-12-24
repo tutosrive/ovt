@@ -1,6 +1,9 @@
 from chromolog import Print  # noqa: EXE002
 
+from ovt.enums.messages import Messages
+
 
 def run():
     p = Print()
-    p.warn("Project under development, just reserving pypi name, check development status: https://github.com/tutosrive/ovt")
+    for message in Messages:
+        p.warn(message)

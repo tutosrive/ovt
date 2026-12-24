@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovt"
-version = "0.0.1dev3"
+version = "0.0.2b1"
 description = "Coming Soon. By now"
 readme = { file = "README.md", content-type = "text/markdown", charset = "utf-8" }
 license = "MIT"
@@ -14,7 +14,8 @@ authors = [
 requires-python = ">=3.9, <4.0"
 
 dependencies = [
-    "textual==8.2.8"
+    "textual==8.2.8",
+    "chromolog==0.2.5"
 ]
 
 classifiers=[
@@ -37,7 +38,6 @@ dev=[
     "textual==8.2.8",
     "textual-dev==1.8.0",
     "build",
-    "chromolog==0.2.5"
 ]
 
 [project.scripts]
