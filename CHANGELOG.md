@@ -1,5 +1,9 @@
 # Change Log
 
+## Future - v0.1.0
+
+- Basic commands: [Callables commands](./TODO.md#Callables-commands)
+
 ## v0.0.2b1
 
 - Just console warns to indicate Pypi Name reservation
