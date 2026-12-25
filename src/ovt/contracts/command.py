@@ -6,7 +6,7 @@ from dataclasses import dataclass
 @dataclass(kw_only=True, repr=False)
 class CommandI(ABC):
     """Interface to define command structure."""
-    options: str
+    options: list[str]
     name: str
 
     @abstractmethod

@@ -1,3 +1,6 @@
 # noqa: EXE002
-def draw_ui() -> None:
-    """Call interface start."""
+
+class __OvtTUI:
+    pass
+
+def draw_ui(): __OvtTUI()
